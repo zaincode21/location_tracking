@@ -7,6 +7,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 
+import utils.transport
+import utils.session
 HOST = os.getenv("HOST", "0.0.0.0")
 PORT = int(os.getenv("PORT", "8000"))
 BASE_DIR = Path(__file__).parent
